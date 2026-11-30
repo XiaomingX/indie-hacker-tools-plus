@@ -149,6 +149,7 @@
 | [Sentry](https://sentry.io/) | **错误追踪**。实时监控应用崩溃、性能瓶颈及 AI 幻觉，独立开发者必备。 |
 | [Datadog / New Relic](https://www.datadog.com/) | **全栈监控**。提供从基础设施到应用层的 360 度监控与可视化看板。 |
 | [BetterStack (Logtail)](https://betterstack.com/) | **极简日志**。现代化的日志收集与 Uptime 监控，UI 极度丝滑。 |
+| [SearchVitals](https://searchvitals.com/) | **性能与诊断**。免费 Core Web Vitals (INP/LCP) 实时诊断、Uptime 状态监控与 AI 爬虫拦截验证。 |
 
 ### 任务调度与自动化 (Job Scheduling & Automation)
 
