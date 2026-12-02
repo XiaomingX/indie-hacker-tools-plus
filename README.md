@@ -360,6 +360,7 @@
 | [Airwallex (空中云汇)](https://www.airwallex.com/) | **跨境金融**。提供低成本的全球收款、付款及虚拟卡服务，适合出海贸易与跨境电商。 |
 | [XTransfer](https://www.xtransfer.cn/) | **B2B 跨境支付**。专注为中小微企业提供全球收付款、结汇及风控服务的跨境金融平台。 |
 | [Modern Treasury](https://www.moderntreasury.com/) | **支付操作平台**。自动化处理复杂的银行支付流、对账及现金管理流程。 |
+| [Hanzilla Local-First B2B Tools](https://tools.hanzilla.co) | **本地优先财务/税务工具集**。80 款 100% 浏览器本地运行、零上传的财务与合规工具（银行对账单 PDF 转 Excel/QBO、ASC 842 租赁、13 周现金流、Cap Table 等），配套 [MIT 开源 CLI 仓库](https://github.com/hanzili/local-first-b2b-tools)。 |
 
 ### 🚀 零工经济与人才招聘 (Gig Economy & Talent)
 
