@@ -220,6 +220,7 @@
 | [RAGAS](https://docs.ragas.io/) | **RAG 评估神器**。专注于检索和生成质量的参考-free 评分框架。 |
 | [Langfuse / LangSmith](https://langfuse.com/) | **全链路观测**。开源/闭源观测与评估平台，支持 Trace、Prompt 管理及评估。 |
 | [Arize Phoenix](https://phoenix.arize.com/) | **开源可观测性**。支持 RAG 可视化、嵌入空间分析及 Agent 追踪。 |
+| [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) | 通过 JSON 绘图协议和白板回放比较模型的视觉解释质量，公开代码、课程与评审记录；属维护者小样本评测。 |
 
 ### LLM 免费试用、评测与聚合 (LLM Playgrounds & Aggregators)
 
