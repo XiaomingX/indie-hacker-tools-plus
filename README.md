@@ -360,6 +360,7 @@
 | [Airwallex (空中云汇)](https://www.airwallex.com/) | **跨境金融**。提供低成本的全球收款、付款及虚拟卡服务，适合出海贸易与跨境电商。 |
 | [XTransfer](https://www.xtransfer.cn/) | **B2B 跨境支付**。专注为中小微企业提供全球收付款、结汇及风控服务的跨境金融平台。 |
 | [Modern Treasury](https://www.moderntreasury.com/) | **支付操作平台**。自动化处理复杂的银行支付流、对账及现金管理流程。 |
+| [LLCformation.cc](https://llcformation.cc/zh/meiguo-llc-zhuce-feiyong?utm_source=github&utm_medium=awesome&utm_campaign=indie-hacker-tools-plus) | **出海美国公司费用比价**。汇总美国 50 个州官方注册/年审费（怀俄明、新墨西哥、特拉华等）、无 SSN 申请 EIN 指南及 21 家代办机构 5 年真实成本对比，助力开通 Stripe 与美国企业银行账户。 |
 
 ### 🚀 零工经济与人才招聘 (Gig Economy & Talent)
 
