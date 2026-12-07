@@ -202,6 +202,7 @@
 | [Shadcn/ui](https://ui.shadcn.com/) | **必选**。基于 Tailwind 的组件库，代码所有权归你。 |
 | [v0 / Bolt.new](https://bolt.new/) | **新工作流**。通过 Prompt 直接生成并部署全栈 Web 应用。 |
 | [Lovart.ai](https://lovart.ai/) | **AI 设计 Agent**。具备“ChatCanvas”无限画布，通过对话方式进行生产级视觉资产设计。 |
+| [帧灵 FrameSprite](https://cn.framesprite.com/) ([Global](https://www.framesprite.com/)) | **AI 2D 游戏素材与切图工作台**。免费免登录浏览器雪碧图切图/打包与 2D 瓦片地图编辑器，支持单图 AI 生成透明序列帧。 |
 
 ### 后端与网关 (Backend & Gateway)
 
