@@ -317,6 +317,7 @@
 | **Midjourney V6 / Flux.1** | 2026 年图像生成的金标准，Flux 在文字渲染与真实感上更胜一筹。 |
 | **HeyGen** | **数字人视频**。目前最强的 AI 数字人生成、视频翻译与口型同步平台。 |
 | **ElevenLabs** | 依然是语音合成（TTS）的霸主，多语言表现无懈可击。 |
+| [Mint Modeler](https://mint.gg/) | **AI 3D 模型与免费 CC0 资产库**。支持文本/参考图生成与修改静态纹理 GLB 3D 模型，并提供 8,500+ 免注册可商用 CC0 1.0 免费 3D 模型、REST API 与托管 MCP 服务。 |
 
 ### AI 工作流、低代码与智能体平台 (AI Workflows & Agent Platforms)
 
