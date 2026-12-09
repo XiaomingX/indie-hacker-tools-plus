@@ -259,6 +259,7 @@
     - **WolframAlpha**: 赋予 AI 极致的科学计算与结构化数据检索能力。
     - **SaaS Connectors (Slack/Jira/Zendesk)**: 在企业内部流转中，这类 MCP 极大地提升了自动化效率，具备极高粘性。
     - **Perplexity MCP**: 利用 Perplexity 的搜索能力实时增强 Agent 的知识库。
+    - [Mint Modeler MCP](https://mcp.mint.gg/docs) - **3D 资产生成 MCP**。托管远程 Streamable HTTP MCP 服务（`https://mcp.mint.gg/mcp`，OAuth 2.1），支持文生/图生 3D GLB 模型并检索 8,500+ 免费 CC0 1.0 3D 模型库。
 
 ### AI 搜索与实时数据获取 (AI Search & Real-time Data)
 
