@@ -254,7 +254,7 @@
     - **GitHub / GitLab**: 管理 Issue、PR 并执行代码搜索。
     - **Brave Search / Google Search**: 解决模型时效性，实现实时联网搜索。
     - **Chrome DevTools**: **Google 开源**。让 Agent 能够操作浏览器进行 UI 调试与自动化测试。
-    - [Tivrin Public MCP](https://tivrin.com/connector) - **零配置免费招聘与薪酬情报 MCP**。提供 7 个公开只读工具（岗位检索、签证筛选、雇主标明薪酬对比），覆盖 465,000+ 岗位与 21+ 市场，零 API Key 即可接入 Claude/Cursor。
+    - [Tivrin Public MCP](https://tivrin.com/connector) - **零配置免费招聘与薪酬情报 MCP**。提供 9 个公开只读工具（岗位检索、签证筛选、雇主标明薪酬对比），覆盖 500,000+ 岗位与 28 个国际市场，零 API Key 即可接入 Claude/Cursor。
 - **高频刚需 (高 ROI 付费)**:
     - [Context7](https://context7.com/) - **高频刚需**。实时同步上百个技术框架的最新文档，解决 AI 幻觉，是开发者最愿意买单的 MCP 之一。
     - **WolframAlpha**: 赋予 AI 极致的科学计算与结构化数据检索能力。
