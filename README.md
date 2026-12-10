@@ -316,6 +316,7 @@
 | **Midjourney V6 / Flux.1** | 2026 年图像生成的金标准，Flux 在文字渲染与真实感上更胜一筹。 |
 | **HeyGen** | **数字人视频**。目前最强的 AI 数字人生成、视频翻译与口型同步平台。 |
 | **ElevenLabs** | 依然是语音合成（TTS）的霸主，多语言表现无懈可击。 |
+| [ViralForge](https://github.com/fendouai/ViralForge) | 本地视频结构分析与可编辑 VFML 项目导出，支持 CLI / MCP；生成后端尚未完整集成。 |
 
 ### AI 工作流、低代码与智能体平台 (AI Workflows & Agent Platforms)
 
