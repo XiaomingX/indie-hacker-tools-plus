@@ -166,6 +166,7 @@
 | [Loops](https://loops.so/) | **SaaS 营销**。专为现代软件设计的邮件自动化平台，简单且强大。 |
 | [Mailgun / SendGrid](https://www.mailgun.com/) | **行业巨头**。高送达率的全球邮件 API，适合大规模营销与事务性邮件。 |
 | [Beehiiv](https://www.beehiiv.com/) | **Newsletter 首选**。针对创作者和 EDM 营销优化的全能平台。 |
+| [Elma](https://elma.sh/) | **SaaS 邮件一体化**。事务邮件 REST API 与 SMTP 中继，同一发信域名下发送 Newsletter 与生命周期邮件，免费额度 1,000 封/月。 |
 
 ### 全球营销、广告与达人撮合 (Global Marketing & Influencer Matching)
 
