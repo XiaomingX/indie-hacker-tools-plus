@@ -259,6 +259,7 @@
     - **WolframAlpha**: 赋予 AI 极致的科学计算与结构化数据检索能力。
     - **SaaS Connectors (Slack/Jira/Zendesk)**: 在企业内部流转中，这类 MCP 极大地提升了自动化效率，具备极高粘性。
     - **Perplexity MCP**: 利用 Perplexity 的搜索能力实时增强 Agent 的知识库。
+    - [Mint Modeler MCP](https://mcp.mint.gg/docs) - **3D 资产生成 MCP**。托管远程 Streamable HTTP MCP 服务（`https://mcp.mint.gg/mcp`，OAuth 2.1），支持文生/图生 3D GLB 模型并检索 8,500+ 免费 CC0 1.0 3D 模型库。
 
 ### AI 搜索与实时数据获取 (AI Search & Real-time Data)
 
@@ -316,6 +317,7 @@
 | **Midjourney V6 / Flux.1** | 2026 年图像生成的金标准，Flux 在文字渲染与真实感上更胜一筹。 |
 | **HeyGen** | **数字人视频**。目前最强的 AI 数字人生成、视频翻译与口型同步平台。 |
 | **ElevenLabs** | 依然是语音合成（TTS）的霸主，多语言表现无懈可击。 |
+| [Mint Modeler](https://mint.gg/) | **AI 3D 模型与免费 CC0 资产库**。支持文本/参考图生成与修改静态纹理 GLB 3D 模型，并提供 8,500+ 免注册可商用 CC0 1.0 免费 3D 模型、REST API 与托管 MCP 服务。 |
 
 ### AI 工作流、低代码与智能体平台 (AI Workflows & Agent Platforms)
 
