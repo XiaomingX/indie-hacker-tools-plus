@@ -227,6 +227,7 @@
 | --- | --- |
 | [LMSYS Chatbot Arena](https://chat.lmsys.org/) | **免费竞技场**。匿名盲测全球最强大语言模型，完全免费，是行业公认的真实性能榜单。 |
 | [Poe](https://poe.com/) | **全能聚合**。Quora 出品，支持一个账号访问所有顶级模型，独立开发者调研首选。 |
+| [Whizi](https://whizi.io/) | **多模型订阅**。一个订阅使用 GPT、Claude、Gemini、Grok、DeepSeek 等 280+ 个模型，对话中可切换模型，另含图片和视频生成、PDF 对话。支持网页、iOS 和 Android，有免费试用。 |
 | [OpenRouter](https://openrouter.ai/) | **开发者网关**。统一 API 访问上百种模型，支持按量付费，极其适合构建多模型切换的应用。 |
 | [Groq Cloud](https://groq.com/) | **极速推理**。体验目前全球最快的 Llama 3 推理，提供免费的开发者测试额度。 |
 | [Hugging Face Chat](https://huggingface.co/chat/) | **开源之光**。完全免费体验最新的顶级开源模型（如 Qwen、Llama 3、Command R+）。 |
