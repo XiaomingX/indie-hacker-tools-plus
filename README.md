@@ -220,6 +220,7 @@
 | [RAGAS](https://docs.ragas.io/) | **RAG 评估神器**。专注于检索和生成质量的参考-free 评分框架。 |
 | [Langfuse / LangSmith](https://langfuse.com/) | **全链路观测**。开源/闭源观测与评估平台，支持 Trace、Prompt 管理及评估。 |
 | [Arize Phoenix](https://phoenix.arize.com/) | **开源可观测性**。支持 RAG 可视化、嵌入空间分析及 Agent 追踪。 |
+| [traceroot](https://github.com/traceroot-ai/traceroot) | **Agent 可观测与评估**。开源平台，记录 Agent 的每次运行，用 LLM 检测器标出出错的 Trace，并支持离线评估，可自托管。 |
 
 ### LLM 免费试用、评测与聚合 (LLM Playgrounds & Aggregators)
 
