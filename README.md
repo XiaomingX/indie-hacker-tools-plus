@@ -358,6 +358,7 @@
 | [Paddle / Lemon Squeezy](https://paddle.com/) | **Merchant of Record (MoR)**。自动代缴全球税务，极大简化了 SaaS 产品的出海合规。 |
 | [Tipalti](https://tipalti.com/) | **自动化 mass payouts**。适合零工平台或全球分销系统，自动处理全球结算与税务表单。 |
 | [Airwallex (空中云汇)](https://www.airwallex.com/) | **跨境金融**。提供低成本的全球收款、付款及虚拟卡服务，适合出海贸易与跨境电商。 |
+| [IMBA Wallet](https://imbawallet.com/) | **加密虚拟卡与 AI Agent 支付 API**。支持 USDT (TRC-20/TON) 充值开立虚拟 Visa/Mastercard 卡（支持 Apple Pay/Google Pay）、150+ 国家旅行 eSIM 及 B2B Ed25519 API/MCP。 |
 | [XTransfer](https://www.xtransfer.cn/) | **B2B 跨境支付**。专注为中小微企业提供全球收付款、结汇及风控服务的跨境金融平台。 |
 | [Modern Treasury](https://www.moderntreasury.com/) | **支付操作平台**。自动化处理复杂的银行支付流、对账及现金管理流程。 |
 
