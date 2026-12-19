@@ -166,6 +166,7 @@
 | [Loops](https://loops.so/) | **SaaS 营销**。专为现代软件设计的邮件自动化平台，简单且强大。 |
 | [Mailgun / SendGrid](https://www.mailgun.com/) | **行业巨头**。高送达率的全球邮件 API，适合大规模营销与事务性邮件。 |
 | [Beehiiv](https://www.beehiiv.com/) | **Newsletter 首选**。针对创作者和 EDM 营销优化的全能平台。 |
+| [Autotouch AI](https://www.autotouch.ai/) | **AI 销售触达**。面向成长型销售团队的 AI 优先多渠道外联与客户开发平台，支持客户调研、邮箱与手机号补全、自动化序列及 REST API / MCP 接入。 |
 
 ### 全球营销、广告与达人撮合 (Global Marketing & Influencer Matching)
 
