@@ -259,6 +259,7 @@
     - **WolframAlpha**: 赋予 AI 极致的科学计算与结构化数据检索能力。
     - **SaaS Connectors (Slack/Jira/Zendesk)**: 在企业内部流转中，这类 MCP 极大地提升了自动化效率，具备极高粘性。
     - **Perplexity MCP**: 利用 Perplexity 的搜索能力实时增强 Agent 的知识库。
+    - [traxy](https://github.com/traxy-ai/traxy-plugin) - 面向 B2B 团队的 AI GTM 引擎，提供托管远程 Streamable HTTP MCP 服务器（`https://api.traxy.ai/api/v1/mcp`，支持 OAuth）与 MIT 开源插件，帮助智能体查找 B2B 线索、执行 ICP 客群筛选（ICP prospecting MCP）以及 LinkedIn 与邮件外联。
 
 ### AI 搜索与实时数据获取 (AI Search & Real-time Data)
 
