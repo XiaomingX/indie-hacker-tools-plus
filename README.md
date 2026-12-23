@@ -58,6 +58,7 @@
 | [Aceternity UI](https://ui.aceternity.com/) | | **现代感利器**。提供极具视觉冲击力的落地页组件。 |
 | [v0.dev](https://v0.dev/) | | **AI 生成 UI**。Vercel 出品，通过自然语言直接生成可用的 React 组件代码。 |
 | [Hyperiux Vault](https://vault.hyperiux.com/) | | **动效组件库**。为 Next.js 打造的动画效果与交互组件集合，通过 CLI 将源码直接复制进项目，拥有完整控制权。 |
+| [ReactHive UI](https://reacthive.dev/) | | **开源动效组件**。免费的 React / Next.js 动画组件（MIT 许可），包含动态背景、滚动动画、轮播、画廊、页面转场与菜单，可通过 shadcn CLI 安装或直接复制源码。 |
 
 ### 内容驱动框架 (Content & SEO)
 
