@@ -326,6 +326,7 @@
 | [ComfyUI](https://github.com/comfyanonymous/ComfyUI) | **最强图像流**。基于节点的 Stable Diffusion 工作流设计，专业玩家首选。 |
 | [飞书 Aily](https://www.feishu.cn/product/aily) | **企业 AI 助手**。集成在飞书中的智能工作助手，助力企业流程自动化。 |
 | [阿里悟空](https://www.alibabacloud.com/) | **办公 AI**。阿里力推的智能办公新物种，深度集成云端与端侧模型。 |
+| [Greta](https://greta.sh/) | **AI 全栈应用生成**。用对话描述需求，自动生成前端、后端与数据库并一键部署上线，后续修改也在对话中完成，适合没有工程团队的出海独立开发者。 |
 
 ### 值得关注的大语言模型 (LLM Watchlist)
 
