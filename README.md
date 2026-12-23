@@ -244,6 +244,7 @@
 | [Semantic Kernel](https://github.com/microsoft/semantic-kernel) | **微软开源**。支持多语言，是构建企业级 Agent 的核心技能框架。 |
 | [LangGraph / AutoGen](https://microsoft.github.io/autogen/) | **复杂协作**。支持多 Agent 之间进行复杂逻辑编排与多轮自动对话。 |
 | [OpenAI Swarm](https://github.com/openai/swarm) | **轻量级编排**。OpenAI 提供的多 Agent 协作教育框架，强调简单性与可组合性。 |
+| [借风析品 Amazon MCP](https://www.jiefengxp.com/mcp) | **跨境出海必备**。覆盖 14 大亚马逊站点的 68 个选品、反查与广告分析工具及 14 套 SOP Skills，Streamable HTTP 远程即插即用（[GitHub 文档](https://github.com/hnnu09/jiefeng-amazon-mcp)）。 |
 
 #### 高影响力 MCP Server 选型
 
