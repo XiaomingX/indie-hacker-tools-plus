@@ -279,6 +279,7 @@
 | [OpenCode](https://opencode.ai/) | **开源 Agent**。支持 TUI 和桌面端，强调开发者控制权与极简工作流。 |
 | [Zed](https://zed.dev/) | **极致性能**。Rust 编写，原生支持 AI 协作，启动速度与内存占用极低。 |
 | [Aider](https://aider.chat/) | **命令行标配**。通过终端直接操作 Git 仓库并进行 AI 编程的最佳实践。 |
+| [Alook](https://alook.ai) | **多人 AI 协作空间**。Apache-2.0 开源团队与社区聊天工具（零座位费、零 Token 加价），支持将本地 Claude Code、Codex、OpenCode 和 Gemini CLI 接入共享频道协作。 |
 
 ### CLI 基础框架与 Agent 原型 (CLI & Agent Prototypes)
 
