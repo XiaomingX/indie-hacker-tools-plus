@@ -177,6 +177,7 @@
 | [Pinterest Ads](https://ads.pinterest.com/) | **高客单价蓝海**。适合家居、时尚、艺术类商品，用户购买意向高且视觉属性强。 |
 | [HypeAuditor / Modash](https://hypeauditor.com/) | **KOL/KOC 撮合与审计**。通过海量数据分析达人真实影响力，避免刷量坑。 |
 | [Grin / Upfluence](https://grin.co/) | **达人管理平台**。一站式处理全球博主联系、寄样、合同与佣金结算的 SaaS 系统。 |
+| [ZHITONG Content Distributor](https://app.xingyuzhitong.com/) | **海外 15 平台社媒内容分发 & 远程 MCP**。通过官方 API 一键定时发布短视频/图文至 YouTube、TikTok、Instagram、Facebook、X 等 15 个海外平台，原生支持 Claude / AI Agent 自动化排期，提供免费档。 |
 
 ### 能力开放平台 (Capability & API Platforms)
 
