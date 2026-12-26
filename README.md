@@ -267,6 +267,7 @@
 | [Tavily](https://tavily.com/) | **AI 搜索专家**。专为 LLM 和 Agent 设计的搜索引擎，返回清洗后的、对模型友好的结构化数据。 |
 | [Exa (Metaphor)](https://exa.ai/) | **神经搜索**。基于神经网络的搜索引擎，擅长通过语义相似度寻找高质量网页链接。 |
 | [Jina Reader](https://r.jina.ai/) | **网页转 Markdown**。将网页内容转化为精简的 Markdown 格式，极大提升 RAG 的检索效率。 |
+| [FinHot（金融热榜）](https://finhot.wangdada8208.xyz/agent) | **财经情报与实时快讯 API/MCP**。免费免注册的中英双语中国与全球财经新闻情报平台，提供开放 REST API v1（OpenAPI）、RSS 及匿名远程 MCP（7 个只读工具，Streamable HTTP），方便 AI Agent 与独立开发者接入最新资讯与热点事件；后端闭源托管，接入文档见 [finhot-mcp](https://github.com/wangdada8208/finhot-mcp)（MIT）。 |
 
 ### 现代 AI 编辑器与 Agent (Modern IDEs & Agents)
 
