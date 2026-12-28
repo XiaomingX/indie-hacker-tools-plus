@@ -370,6 +370,7 @@
 | [Toptal](https://www.toptal.com/) | **精英网络**。只招聘全球前 3% 的顶尖技术人才，适合使命必达的核心项目。 |
 | [Contra](https://contra.com/) | **零佣金新锐**。针对现代自由职业者的社区化平台，UI 精美，强调个人品牌。 |
 | [jobleap.cn](https://jobleap.cn/) | **职场进阶**。国内领先的 AI 面试与职位聚合平台，校招与社招求职必备工具。 |
+| [OfferWoo](https://offerwoo.com/en/) | **AI 面试准备与实时辅助**。基于个人简历与 JD 的中英双语技术面试练习与实时辅助工具（支持 macOS 15+ Apple Silicon 原生客户端、Windows 10/11 原生客户端及网页端；30 分钟/14 天免费试用，一次性时长包 US$39.99 起）。 |
 
 ### 🛒 全球 C2C 交易与二手市场 (C2C Marketplaces)
 
