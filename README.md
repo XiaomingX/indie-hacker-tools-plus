@@ -360,6 +360,7 @@
 | [Airwallex (空中云汇)](https://www.airwallex.com/) | **跨境金融**。提供低成本的全球收款、付款及虚拟卡服务，适合出海贸易与跨境电商。 |
 | [XTransfer](https://www.xtransfer.cn/) | **B2B 跨境支付**。专注为中小微企业提供全球收付款、结汇及风控服务的跨境金融平台。 |
 | [Modern Treasury](https://www.moderntreasury.com/) | **支付操作平台**。自动化处理复杂的银行支付流、对账及现金管理流程。 |
+| [Amazon VAT Invoice Auditor](https://amazon-vat.metamirror.club/?utm_source=github&utm_medium=directory&utm_campaign=xiaomingx_indie_20261229) | **跨境财税审计**。面向亚马逊欧英跨境卖家的浏览器扩展，本地零上传批量核验 EU/UK VAT 发票、德国 §14 UStG EN-16931 XML 合规及多币种结算轧差（CWS v1.1.4 在架，含免费本地核验层）。 |
 
 ### 🚀 零工经济与人才招聘 (Gig Economy & Talent)
 
