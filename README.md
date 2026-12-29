@@ -259,6 +259,7 @@
     - **WolframAlpha**: 赋予 AI 极致的科学计算与结构化数据检索能力。
     - **SaaS Connectors (Slack/Jira/Zendesk)**: 在企业内部流转中，这类 MCP 极大地提升了自动化效率，具备极高粘性。
     - **Perplexity MCP**: 利用 Perplexity 的搜索能力实时增强 Agent 的知识库。
+    - [Appcanto MCP](https://appcanto.com/en) ([GitHub](https://github.com/Younkyum/appcanto-mcp)): **独立开发者移动应用营收 MCP**。远程 Streamable HTTP 服务 (`https://api.appcanto.com/mcp`，Personal Bearer token 认证)，提供 21 个工具 (12 只读 Finance + 9 管理 Admin)，在 Claude Code / Cursor 中统一查询 App Store Connect、Google Play、AdMob、AdSense 和 GA4 收入、下载与结算，单应用免费。
 
 ### AI 搜索与实时数据获取 (AI Search & Real-time Data)
 
