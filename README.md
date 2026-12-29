@@ -177,6 +177,7 @@
 | [Pinterest Ads](https://ads.pinterest.com/) | **高客单价蓝海**。适合家居、时尚、艺术类商品，用户购买意向高且视觉属性强。 |
 | [HypeAuditor / Modash](https://hypeauditor.com/) | **KOL/KOC 撮合与审计**。通过海量数据分析达人真实影响力，避免刷量坑。 |
 | [Grin / Upfluence](https://grin.co/) | **达人管理平台**。一站式处理全球博主联系、寄样、合同与佣金结算的 SaaS 系统。 |
+| [SlideCraft](https://slidecraft.si/) | **多图轮播排版神器**。粘贴纯文字或 Markdown 3 分钟生成小红书（3:4）、Threads / IG / LinkedIn PDF（4:5）、抖音（9:16）等 17 平台高清卡片，原生适配简/繁/日/英字形，浏览器本地导出。 |
 
 ### 能力开放平台 (Capability & API Platforms)
 
