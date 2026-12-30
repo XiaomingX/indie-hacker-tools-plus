@@ -41,6 +41,7 @@
 | --- | --- |
 | [T3 Stack](https://create.t3.gg/) | **类型安全**。Next.js + TypeScript + tRPC 的极致开发体验。 |
 | [Marblism](https://www.marblism.com/) | **AI 生成全栈**。通过 Prompt 直接生成包含后端、数据库和前端的完整 SaaS。 |
+| [Supastack](https://supastack.dev) | AI SaaS starter kit for Next.js / TanStack Start web, Expo iOS/Android mobile, Tauri desktop, and browser extension on one backend with auth, 8 billing providers, and AI usage budgets. |
 
 ### 管理后台 (Admin Panels)
 
