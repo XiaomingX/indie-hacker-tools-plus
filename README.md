@@ -234,6 +234,8 @@
 
 ### Agent 协议、MCP 生态与高影响力 Skill (Agentic Ecosystem)
 
+- **[RankInPublic Agents & MCP](https://github.com/sonnet35/rankinpublic-agents)**：零认证远程 MCP Server (`https://rankinpublic.xyz/api/mcp`) 与无密钥产品提交 API，支持 AI Agent 一键将出海产品发布到 DR 55 榜单并验证免费 dofollow 外链。
+
 | 工具/平台 | 备注 |
 | --- | --- |
 | [MCP (Model Context Protocol)](https://modelcontextprotocol.io/) | **行业标准**。Anthropic 发起，旨在统一 AI 模型与外部数据工具的连接标准。 |
