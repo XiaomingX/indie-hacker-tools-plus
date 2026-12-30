@@ -32,6 +32,7 @@
 📋 [100k-us-domains:ai导航站点数据集](https://github.com/XiaomingX/100k-us-domains)
 
 🧠 [世界上覆盖最全的优秀Qwen（千问）提示语大全](https://github.com/XiaomingX/awesome-qwen-prompt-insight)
+- [dpeakm 福利专区](https://dpeakm.com/freebies/) - 免费额度逐个核条款：学生优惠、创业额度、云免费档，亲测标注绑卡与到期。
 
 ## Web 开发模板 (2026 精选版)
 
