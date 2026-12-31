@@ -220,6 +220,7 @@
 | [RAGAS](https://docs.ragas.io/) | **RAG 评估神器**。专注于检索和生成质量的参考-free 评分框架。 |
 | [Langfuse / LangSmith](https://langfuse.com/) | **全链路观测**。开源/闭源观测与评估平台，支持 Trace、Prompt 管理及评估。 |
 | [Arize Phoenix](https://phoenix.arize.com/) | **开源可观测性**。支持 RAG 可视化、嵌入空间分析及 Agent 追踪。 |
+| [agentest](https://github.com/srpadmanabhuni/agentest) | **Agent 轨迹离线检查**。读取录制的 OpenTelemetry 轨迹，用确定性规则检查工具参数错误、跳过审批、失败后声称成功等问题；无需 LLM 评审，Apache-2.0 开源。 |
 
 ### LLM 免费试用、评测与聚合 (LLM Playgrounds & Aggregators)
 
