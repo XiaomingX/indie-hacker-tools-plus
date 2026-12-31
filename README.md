@@ -316,6 +316,7 @@
 | **Midjourney V6 / Flux.1** | 2026 年图像生成的金标准，Flux 在文字渲染与真实感上更胜一筹。 |
 | **HeyGen** | **数字人视频**。目前最强的 AI 数字人生成、视频翻译与口型同步平台。 |
 | **ElevenLabs** | 依然是语音合成（TTS）的霸主，多语言表现无懈可击。 |
+| [APEXER Free Preflight Tools](https://apexerai.com/free-tools) | **免登录零上传**。纯浏览器本地运行的 7 款电商商品图与 9:16 视频上架前预检工具（白底占比、多平台裁切框、批改补白 ZIP、详情长图切图、PNG 边缘溢色与 XMP/ICC/EXIF 只读检查），开源清单见 [MIT Repo](https://github.com/ApexerAI/ecommerce-image-video-preflight-checklist)。 |
 
 ### AI 工作流、低代码与智能体平台 (AI Workflows & Agent Platforms)
 
