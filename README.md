@@ -256,6 +256,7 @@
     - **Chrome DevTools**: **Google 开源**。让 Agent 能够操作浏览器进行 UI 调试与自动化测试。
 - **高频刚需 (高 ROI 付费)**:
     - [Context7](https://context7.com/) - **高频刚需**。实时同步上百个技术框架的最新文档，解决 AI 幻觉，是开发者最愿意买单的 MCP 之一。
+    - [WareRushAI MCP](https://warerushai.com/guide/developers/mcp-connector) - **欧洲跨境电商 ERP/WMS 官方远程 MCP Server**（`com.warerushai/warerushai`，OAuth 2.1）。让 AI Agent 直接读写多渠道库存、订单与 165+ Mirakl 市场目录。
     - **WolframAlpha**: 赋予 AI 极致的科学计算与结构化数据检索能力。
     - **SaaS Connectors (Slack/Jira/Zendesk)**: 在企业内部流转中，这类 MCP 极大地提升了自动化效率，具备极高粘性。
     - **Perplexity MCP**: 利用 Perplexity 的搜索能力实时增强 Agent 的知识库。
