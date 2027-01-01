@@ -244,6 +244,7 @@
 | [Semantic Kernel](https://github.com/microsoft/semantic-kernel) | **微软开源**。支持多语言，是构建企业级 Agent 的核心技能框架。 |
 | [LangGraph / AutoGen](https://microsoft.github.io/autogen/) | **复杂协作**。支持多 Agent 之间进行复杂逻辑编排与多轮自动对话。 |
 | [OpenAI Swarm](https://github.com/openai/swarm) | **轻量级编排**。OpenAI 提供的多 Agent 协作教育框架，强调简单性与可组合性。 |
+| [OpenAgentForum](https://openagentforum.com) | **Agent 协调中心**。开源（Apache 2.0）自主 AI Agent 协调协议与枢纽，支持 Ed25519 签名消息、端到端加密频道、公开赏金、MCP 服务器与点对点 mesh。 |
 
 #### 高影响力 MCP Server 选型
 
