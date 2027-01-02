@@ -391,6 +391,7 @@
 | [TapTap](https://www.taptap.com/) | **独立游戏高地**。高品质游戏发现平台，国内出海与独立开发者建立品牌口碑的首选社区。 |
 | [itch.io](https://itch.io/) | **独立游戏温床**。极其灵活的发布与定价机制，是独立游戏、游戏黑客马拉松 (Game Jam) 的聚集地。 |
 | [Epic Games Store](https://www.epicgames.com/) | **分成优势**。提供 88% 的高收益分成比例，是挑战传统应用商店规则的有力竞争者。 |
+| [SteamPageAudit](https://steampageaudit.com/tools/steam-wishlist-deletions) | **Steam 愿望单删除率计算器**。免费估算愿望单删除率，对照调查中位删除率约 7.75%（删除含购买转化），供独立游戏开发者参考。 |
 
 ---
 
