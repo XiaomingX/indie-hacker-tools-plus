@@ -99,6 +99,7 @@
 | [Elasticsearch](https://www.elastic.co/) | **行业标准**。分布式搜索与分析引擎，适用于海量数据的全文检索与实时分析。 |
 | [Meilisearch](https://www.meilisearch.com/) | **极速轻量**。专注于开发者体验的开源搜索引擎，开箱即用，搜索体验极佳。 |
 | [Algolia](https://www.algolia.com/) | **即时搜索**。托管式搜索服务，提供极致的搜索体验，支持毫秒级全文检索。 |
+| [Sumlator](https://sumlator.com) | **开放网络技术栈搜索引擎**。零认证免费查询 1950 万+ 网站排名、原始 HTML/HTTP 头/技术栈、1.26 亿反链、CC BY 4.0 开放数据集与三支柱 MCP 服务器。 |
 
 ### API 基础设施与 SDK 自动生成 (API & SDK Generation)
 
